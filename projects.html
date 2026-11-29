@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Yaobin Yang · UC Berkeley</title>
-  <meta name="description" content="Research projects, high-performance geomechanics simulations (3D MPM, DG-FEM Phase-Field, DPG), and distributed fiber-optic sensing deployments of Dr. Yaobin Yang." />
+  <meta name="description" content="Research projects, high-performance geomechanics simulations (3D MPM, DG-FEM Phase-Field, DPG, Cosserat Rods), and distributed fiber-optic sensing deployments of Dr. Yaobin Yang." />
   <meta name="author" content="Yaobin Yang" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,8 +51,8 @@
       </header>
 
       <div class="sim-tabs">
-        <button type="button" class="sim-tab active" data-sim-filter="all" data-en="all (8)" data-zh="全部项目 (8)">all (8)</button>
-        <button type="button" class="sim-tab" data-sim-filter="computation" data-en="computational geomechanics (4)" data-zh="计算地质力学 (4)">computational geomechanics (4)</button>
+        <button type="button" class="sim-tab active" data-sim-filter="all" data-en="all (9)" data-zh="全部项目 (9)">all (9)</button>
+        <button type="button" class="sim-tab" data-sim-filter="computation" data-en="computational geomechanics (5)" data-zh="计算地质力学 (5)">computational geomechanics (5)</button>
         <button type="button" class="sim-tab" data-sim-filter="sensing" data-en="fiber-optic sensing &amp; infrastructure (4)" data-zh="光纤传感与基础设施 (4)">fiber-optic sensing &amp; infrastructure (4)</button>
       </div>
 
@@ -117,7 +117,86 @@
           </div>
         </article>
 
-        <!-- Project 3: Distributed Fiber-Optic 3D Shape Sensing (1 Video) -->
+        <!-- Project 3: Ultraweak DPG 3D Poroelastic Wave Solver for DAS (Latest Nov 29 Video) -->
+        <article class="al-card sim-card" data-sim-category="computation">
+          <div class="al-card-media contain-media" style="background-color:#ffffff;">
+            <video src="assets/videos/dpg_sweep3d_1000to50Hz.mp4" poster="assets/img/dpg_3d_inclusions.png" autoplay loop muted playsinline controls preload="metadata" style="background-color:#ffffff;"></video>
+          </div>
+          <div class="al-card-body">
+            <h3 class="al-card-title" data-en="Ultraweak DPG Solver for 3D Poroelastic Waves &amp; DAS" data-zh="面向分布式声学传感的三维超弱 DPG 多孔弹性波求解器">
+              Ultraweak DPG Solver for 3D Poroelastic Waves &amp; DAS
+            </h3>
+            <p class="al-card-text"
+               data-en="Unconditionally inf-sup stable 3D ultraweak Discontinuous Petrov-Galerkin Helmholtz solver for three-phase unsaturated poroelastic wave propagation (1000 Hz to 50 Hz frequency sweep with buried granite boulder and air cavities)."
+               data-zh="无条件 inf-sup 稳定的三维超弱间断 Petrov-Galerkin（DPG）三相非饱和多孔弹性波求解器，解析含花岗岩孤石与空气空洞的非均匀半空间 1000 Hz 至 50 Hz 扫频波场散射。">
+              Unconditionally inf-sup stable 3D ultraweak Discontinuous Petrov-Galerkin Helmholtz solver for three-phase unsaturated poroelastic wave propagation (1000 Hz to 50 Hz frequency sweep with buried granite boulder and air cavities).
+            </p>
+            <div class="al-card-links">
+              <button type="button" class="btn-sm"
+                      data-lightbox-video="assets/videos/dpg_sweep3d_1000to50Hz.mp4"
+                      data-title-en="3D Ultraweak DPG Frequency Sweep (1000 Hz to 50 Hz) with Granite Boulder and Air Cavities"
+                      data-title-zh="三维超弱 DPG 多孔弹性波扫频仿真（1000 Hz 至 50 Hz）"
+                      data-caption-en="3D cut-away visualization of harmonic vertical solid displacement across a descending 1000 Hz to 50 Hz frequency sweep in a three-phase unsaturated poroelastic half-space with buried granite boulder and air cavities.">
+                EXPAND VIDEO
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Matrix-Free DG Dynamic Cosserat Rods (Latest Nov 29 HD Video) -->
+        <article class="al-card sim-card" data-sim-category="computation">
+          <div class="al-card-media">
+            <video src="assets/videos/cosserat_woven_sphere.mp4" poster="assets/img/cosserat_woven_sphere.png" autoplay loop muted playsinline controls preload="metadata"></video>
+          </div>
+          <div class="al-card-body">
+            <h3 class="al-card-title" data-en="Matrix-Free DG Dynamic Cosserat Rods &amp; Contact Mechanics" data-zh="无矩阵间断伽辽金动态 Cosserat 杆与摩擦接触力学">
+              Matrix-Free DG Dynamic Cosserat Rods &amp; Contact Mechanics
+            </h3>
+            <p class="al-card-text"
+               data-en="Matrix-free Discontinuous Galerkin simulator for geometrically exact 3D Cosserat rods with symmetric frictional contact, modeling woven rod fabrics, braided ropes, bioinspired self-burrowing actuators, and marine DAS cables."
+               data-zh="几何精确三维 Cosserat 杆无矩阵间断伽辽金求解器，支持对称摩擦接触，用于编织结构、多股绞绳、仿生自钻埋结构（美国临时专利 63/877,853）与海洋光缆动力学仿真。">
+              Matrix-free Discontinuous Galerkin simulator for geometrically exact 3D Cosserat rods with symmetric frictional contact, modeling woven rod fabrics, braided ropes, bioinspired self-burrowing actuators, and marine DAS cables.
+            </p>
+            <div class="al-card-links">
+              <button type="button" class="btn-sm"
+                      data-lightbox-video="assets/videos/cosserat_woven_sphere.mp4"
+                      data-title-en="Matrix-Free DG Dynamic Cosserat Rods: Woven Cloth Impacted by Rigid Sphere"
+                      data-title-zh="无矩阵 DG 动态 Cosserat 杆：20 根交织杆网受刚性球冲击仿真"
+                      data-caption-en="20 interlaced Cosserat rods (10x10 weave, symmetric frictional contact mu = 0.3) impacted by a descending rigid sphere, simulated with matrix-free Discontinuous Galerkin in deal.II.">
+                EXPAND VIDEO
+              </button>
+              <a href="https://ssrn.com/abstract=7417101" target="_blank" rel="noopener" class="btn-sm">SSRN PREPRINT</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 (Full-Span): Guided Waves on Submerged Mooring Lines via DAS (Latest Nov 29 Video) -->
+        <article class="al-card sim-card full-span" data-sim-category="sensing">
+          <div class="al-card-media split-video-media">
+            <video src="assets/videos/guided_wave_rope_tap.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
+          </div>
+          <div class="al-card-body">
+            <h3 class="al-card-title" data-en="Guided Waves &amp; Tension Monitoring on Submerged Mooring Lines (DAS)" data-zh="基于分布式声学传感（DAS）的水下系泊缆导波传播与张力监测">
+              Guided Waves &amp; Tension Monitoring on Submerged Mooring Lines (DAS)
+            </h3>
+            <p class="al-card-text"
+               data-en="Registered four-pass Distributed Acoustic Sensing (DAS) along a 35.7 m submerged mooring rope captures fast transverse guided waves, standing normal modes, and surface-wave directional separation to estimate axial mooring tension in real time."
+               data-zh="利用四通道配准分布式声学传感（DAS）监测 35.7 米水下系泊绳的快速横波导波传播、驻波固有模态与水面波定向分离，实现系泊张力实时反演与海洋环境监测。">
+              Registered four-pass Distributed Acoustic Sensing (DAS) along a 35.7 m submerged mooring rope captures fast transverse guided waves, standing normal modes, and surface-wave directional separation to estimate axial mooring tension in real time.
+            </p>
+            <div class="al-card-links">
+              <button type="button" class="btn-sm"
+                      data-lightbox-video="assets/videos/guided_wave_rope_tap.mp4"
+                      data-title-en="Fast Transverse Guided Waves & Standing Normal Modes on a Submerged Mooring Rope (DAS)"
+                      data-title-zh="水下系泊缆横向导波传播与驻波模态实时 DAS 监测"
+                      data-caption-en="Registered 4-pass DAS measurements on a 35.7 m submerged mooring rope (T = 3.73 kN, guided speed c = 32.9 m/s): live rope response transitioning from traveling impact pulse into standing normal modes, space-time waterfall, and harmonic spectrum.">
+                EXPAND VIDEO
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Distributed Fiber-Optic 3D Shape Sensing (1 Video) -->
         <article class="al-card sim-card" data-sim-category="sensing">
           <div class="al-card-media">
             <span class="al-card-badge">Cosserat Rod · Live Shape Sensing</span>
@@ -142,7 +221,7 @@
           </div>
         </article>
 
-        <!-- Project 4: Critical Lifelines & Deep Foundations Monitoring via DFOS & PDECO (Figure) -->
+        <!-- Project 7: Critical Lifelines & Deep Foundations Monitoring via DFOS & PDECO (Figure) -->
         <article class="al-card sim-card" data-sim-category="sensing">
           <div class="al-card-media">
             <span class="al-card-badge">DFOS + PDECO · Field Lifelines</span>
@@ -165,63 +244,14 @@
               Transforms an operating water pipeline crossing the Hayward Fault into a millimeter-per-year seismic fault sensor (GRL, 2026) and infers pile capacity and eccentric load-transfer via PDE-constrained optimization (CompGeo &amp; ASCE JGGE, 2026).
             </p>
             <div class="al-card-links">
+              <a href="https://doi.org/10.1029/2026GL123978" target="_blank" rel="noopener" class="btn-sm">GRL</a>
               <a href="https://doi.org/10.1016/j.compgeo.2026.108131" target="_blank" rel="noopener" class="btn-sm">COMPGEO</a>
               <a href="https://doi.org/10.1061/JGGEFK.GTENG-14998" target="_blank" rel="noopener" class="btn-sm">ASCE JGGE</a>
             </div>
           </div>
         </article>
 
-        <!-- Project 5: Ultraweak DPG 3D Poroelastic Wave Solver for DAS (Figure) -->
-        <article class="al-card sim-card" data-sim-category="computation">
-          <div class="al-card-media contain-media">
-            <span class="al-card-badge">Ultraweak DPG · Poroelastic Waves</span>
-            <button type="button" class="al-card-expand"
-                    data-lightbox-src="assets/img/dpg_3d_inclusions.png"
-                    data-title-en="3D Ultraweak Discontinuous Petrov-Galerkin (DPG) Poroelastic Wave Solver"
-                    data-title-zh="三维超弱间断 Petrov-Galerkin (DPG) 多孔弹性波求解器"
-                    data-caption-en="Unconditionally stable 2D/3D ultraweak DPG Helmholtz solver resolving P1, P2, and P3 wave modes and direct strain scattering across sharp saturation interfaces for Distributed Acoustic Sensing (DAS).">
-              Expand
-            </button>
-            <img src="assets/img/dpg_3d_inclusions.png" alt="3D Ultraweak DPG Poroelastic Wave Scattering" loading="lazy" />
-          </div>
-          <div class="al-card-body">
-            <h3 class="al-card-title" data-en="Ultraweak DPG Solver for 3D Poroelastic Waves &amp; DAS" data-zh="面向分布式声学传感的三维超弱 DPG 多孔弹性波求解器">
-              Ultraweak DPG Solver for 3D Poroelastic Waves &amp; DAS
-            </h3>
-            <p class="al-card-text"
-               data-en="Unconditionally inf-sup stable 2D/3D ultraweak Discontinuous Petrov-Galerkin Helmholtz solver for three-phase unsaturated poroelastic wave propagation across Biot-Darcy and squirt-flow regimes."
-               data-zh="无条件 inf-sup 稳定的三维超弱间断 Petrov-Galerkin（DPG）三相非饱和多孔弹性波求解器，无锁死解析跨饱和度突变界面的应变散射场。">
-              Unconditionally inf-sup stable 2D/3D ultraweak Discontinuous Petrov-Galerkin Helmholtz solver for three-phase unsaturated poroelastic wave propagation across Biot-Darcy and squirt-flow regimes.
-            </p>
-          </div>
-        </article>
-
-        <!-- Project 6: Dynamic Cosserat Rods & Bioinspired Self-Burrowing Actuators (Figure) -->
-        <article class="al-card sim-card" data-sim-category="sensing">
-          <div class="al-card-media contain-media">
-            <span class="al-card-badge">Cosserat Dynamics · Bioinspired Drilling</span>
-            <button type="button" class="al-card-expand"
-                    data-lightbox-src="assets/img/cosserat_capstan_braid.png"
-                    data-title-en="Matrix-Free DG Dynamic Cosserat Rods & Bioinspired Self-Burrowing Actuators"
-                    data-title-zh="无矩阵 DG 动态 Cosserat 杆与仿生自钻埋播种机器人"
-                    data-caption-en="Geometrically exact 3D Cosserat rod dynamics capturing frictional contact, multi-strand braiding, and seed-inspired aerial penetration mechanics (NSF GCR Rooted in Nature, U.S. Provisional Patent 63/877,853).">
-              Expand
-            </button>
-            <img src="assets/img/cosserat_capstan_braid.png" alt="Dynamic Cosserat Rods and Bioinspired Mechanics" loading="lazy" />
-          </div>
-          <div class="al-card-body">
-            <h3 class="al-card-title" data-en="Dynamic Cosserat Rods &amp; Bioinspired Self-Burrowing Robotics" data-zh="动态 Cosserat 杆力学与仿生自钻埋播种机器人">
-              Dynamic Cosserat Rods &amp; Bioinspired Self-Burrowing Robotics
-            </h3>
-            <p class="al-card-text"
-               data-en="Matrix-free Discontinuous Galerkin simulation of slender rods with frictional contact, supporting the design of seed-inspired aerial penetrating actuators (U.S. Provisional Patent No. 63/877,853) and marine DAS cables."
-               data-zh="细长杆大变形与摩擦接触的无矩阵间断伽辽金数值模拟，支撑仿生自钻埋空中播种器研发（美国临时专利 63/877,853）及海底传感光缆动力学分析。">
-              Matrix-free Discontinuous Galerkin simulation of slender rods with frictional contact, supporting the design of seed-inspired aerial penetrating actuators (U.S. Provisional Patent No. 63/877,853) and marine DAS cables.
-            </p>
-          </div>
-        </article>
-
-        <!-- Project 7: 3D Landslide Runout & Hazard Chain Modeling (Figure) -->
+        <!-- Project 8: 3D Landslide Runout & Hazard Chain Modeling (Figure) -->
         <article class="al-card sim-card" data-sim-category="computation">
           <div class="al-card-media contain-media">
             <span class="al-card-badge">LandslideDG · 3D Hazard Chain</span>
@@ -246,7 +276,7 @@
           </div>
         </article>
 
-        <!-- Project 8: Smart Construction through 3D Concrete Printing & Custom Sensors (Figure) -->
+        <!-- Project 9: Smart Construction through 3D Concrete Printing & Custom Sensors (Figure) -->
         <article class="al-card sim-card" data-sim-category="sensing">
           <div class="al-card-media">
             <span class="al-card-badge">3D Concrete Printing · Custom Sensors</span>
