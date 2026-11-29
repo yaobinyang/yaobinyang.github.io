@@ -19,7 +19,7 @@ const BIBTEX_ENTRIES = {
   title   = {Flow-Induced Vibration Suppression for Distributed Fiber Optic Sensing Cables in Turbulent Marine Environments},
   journal = {Journal of Ocean Engineering and Science},
   year    = {2026},
-  note    = {Accepted}
+  url     = {https://www.sciencedirect.com/science/article/pii/S2468013326002135}
 }`,
   "Shin_EccentricLoad": `@article{Shin_EccentricLoad,
   author  = {Shin, Gyu-Beom and Yang, Yaobin and Pelecanos, Loizos and Mevoli, Federica Angela and Yeskoo, Andrew and Shantz, Tom and Soga, Kenichi},
