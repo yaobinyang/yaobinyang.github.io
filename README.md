@@ -1,6 +1,8 @@
-# Yaobin Yang, Ph.D. — Academic Homepage (`github.io`)
+# Yaobin Yang, Ph.D. — Academic Homepage
 
-Personal academic portfolio and research homepage for **Dr. Yaobin Yang** (Postdoctoral Researcher, Department of Civil and Environmental Engineering, University of California, Berkeley).
+Live website: **[https://yaobinyang.github.io/](https://yaobinyang.github.io/)**
+
+Personal academic portfolio and research homepage for **Dr. Yaobin Yang (杨耀斌)**, Postdoctoral Researcher in the Department of Civil and Environmental Engineering at the University of California, Berkeley.
 
 ## Features
 
